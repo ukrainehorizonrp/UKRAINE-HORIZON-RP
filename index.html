@@ -10,14 +10,23 @@
   <!-- Превʼю посилання (Telegram, Discord тощо) -->
   <meta property="og:title" content="UKRAINE HORIZON RP — Український RP-сервер EH">
   <meta property="og:description" content="Топовий український RP-сервер в EH у форматі Medium RP.">
-  <meta property="og:image" content="https://i.postimg.cc/W1PMLTJR/image-%284%29.webp">
-  <meta property="og:image:width" content="512">
-  <meta property="og:image:height" content="512">
+  <meta property="og:image" content="https://ukraine-horizon-rp.ukrainehorizonrp.workers.dev/preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="UKRAINE HORIZON RP — український RP-сервер в EH">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:site_name" content="UKRAINE HORIZON RP">
   <meta property="og:url" content="https://ukraine-horizon-rp.ukrainehorizonrp.workers.dev/">
   <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:image" content="https://i.postimg.cc/W1PMLTJR/image-%284%29.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="UKRAINE HORIZON RP — Український RP-сервер EH">
+  <meta name="twitter:description" content="Топовий український RP-сервер в EH у форматі Medium RP.">
+  <meta name="twitter:image" content="https://ukraine-horizon-rp.ukrainehorizonrp.workers.dev/preview.jpg">
+  <meta name="theme-color" content="#05070a">
   <link rel="icon" href="https://i.postimg.cc/MGKQnKVH/file-0000000025e481f68637ad281142736f.webp" type="image/webp">
+  <link rel="preload" as="image" href="bg.webp" type="image/webp" media="(min-width:701px)">
+  <link rel="preload" as="image" href="bg-sm.webp" type="image/webp" media="(max-width:700px)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://i.postimg.cc">
@@ -26,10 +35,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="adaptive.css">
+  <link rel="stylesheet" href="snow.css?v=4">
 </head>
 <body>
 
   <div class="bg"></div>
+  <canvas id="snow-canvas"></canvas>
 
   <div class="clock" id="clock">--:--:--</div>
 
@@ -239,5 +250,6 @@
   <script src="правила/organs-data.js" defer></script>
   <script src="правила/codes-data.js" defer></script>
   <script src="script.js" defer></script>
+  <script src="snow.js?v=4" defer></script>
 </body>
 </html>
