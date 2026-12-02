@@ -139,7 +139,6 @@ img {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  filter: blur(6px) brightness(0.75);
   z-index: -2;
   opacity: 0;
   animation: fadeIn 1s ease-out forwards;

@@ -1,19 +1,6 @@
 "use strict";
 
-(function autoReloadOnEntry() {
-  const GUARD_KEY = "autoReloadedOnce";
-
-  try {
-    if (sessionStorage.getItem(GUARD_KEY)) return;
-    sessionStorage.setItem(GUARD_KEY, "1");
-  } catch (e) {
-    return;
-  }
-
-  window.__willReload = true;
-  location.reload();
-})();
-
+const PLACEHOLDER_AVATAR = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 68 68'%3E%3Crect width='68' height='68' fill='%23283040'/%3E%3Ccircle cx='34' cy='26' r='11' fill='%23566074'/%3E%3Cpath d='M12 62c2-14 12-20 22-20s20 6 22 20z' fill='%23566074'/%3E%3C/svg%3E";
 
 function debounce(fn, wait = 180) {
   let timer = null;
@@ -361,7 +348,7 @@ function highlightText(text, query) {
   if (!rolesGrid || typeof staffData === "undefined") return;
 
   function renderStaffMember(member) {
-    const avatar = member.avatar || "https://via.placeholder.com/68";
+    const avatar = member.avatar || PLACEHOLDER_AVATAR;
     return `
       <div class="staff-member">
         <img data-src="${esc(avatar)}" alt="" decoding="async">
@@ -810,6 +797,7 @@ function highlightText(text, query) {
   if (!clockEl) return;
 
   function updateClock() {
+    if (document.hidden) return;
     const now = new Date().toLocaleTimeString("uk-UA", {
       timeZone: "Europe/Kyiv",
       hour: "2-digit",
@@ -890,37 +878,22 @@ reviewCard.innerHTML = `
     renderReview(currentIndex);
   }
 
-  let autoTimer = setInterval(goNext, 10000);
+  const communityTab = document.getElementById("community");
+  const autoNext = () => {
+    if (document.hidden || !communityTab || !communityTab.classList.contains("active")) return;
+    goNext();
+  };
+  let autoTimer = setInterval(autoNext, 10000);
 
   function resetAutoTimer() {
     clearInterval(autoTimer);
-    autoTimer = setInterval(goNext, 10000);
+    autoTimer = setInterval(autoNext, 10000);
   }
 
   prevBtn.addEventListener("click", () => { goPrev(); resetAutoTimer(); });
   nextBtn.addEventListener("click", () => { goNext(); resetAutoTimer(); });
 
   renderReview(currentIndex);
-})();
-
-
-(() => {
-  const bg = document.querySelector(".bg");
-  if (!bg) return;
-  if (!window.matchMedia("(hover:hover) and (pointer:fine)").matches) return;
-
-  let ticking = false, mx = 0, my = 0;
-  window.addEventListener("mousemove", (e) => {
-    mx = e.clientX; my = e.clientY;
-    if (ticking) return;
-    ticking = true;
-    requestAnimationFrame(() => {
-      const x = (mx / window.innerWidth - .5) * 8;
-      const y = (my / window.innerHeight - .5) * 8;
-      bg.style.transform = `translate(${x}px,${y}px) scale(1.03)`;
-      ticking = false;
-    });
-  }, { passive: true });
 })();
 
 
@@ -1061,9 +1034,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const searchInput = document.getElementById('territories-search');
     if (searchInput) {
-        searchInput.addEventListener('input', (e) => {
+        searchInput.addEventListener('input', debounce((e) => {
             renderTerritories(e.target.value);
-        });
+        }));
     }
 });
 
@@ -1075,7 +1048,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const WORKER = "https://uh-counter.ukrainehorizonrp.workers.dev";
   const SESSION_FLAG = "visitCounted";
-  const POLL_MS = 10000;
+  const POLL_MS = 60000;
   
   function show(n) {
     el.textContent = Number(n).toLocaleString("uk-UA");
