@@ -987,7 +987,7 @@ rootMargin:"0px 0px -60px 0px"
 
 /* .reviews-header прибрано зі списку: він ховав кнопку разом із собою */
 document.querySelectorAll(
-".review-card,.join-box,.license-result-card,.rules-grid,.roles-grid,.gallery-card"
+".review-card,.join-box,.license-result-card,.rules-grid,.roles-grid"
 ).forEach(el=>{
 
 el.classList.add("animate-item");

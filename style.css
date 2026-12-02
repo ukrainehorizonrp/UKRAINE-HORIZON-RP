@@ -552,11 +552,6 @@ img {
     opacity .7s cubic-bezier(.22,1,.36,1);
 }
 
-.rule-card.flash {
-  border-color: #ff4d4d;
-  box-shadow: 0 0 0 3px rgba(255, 77, 77, 0.35);
-}
-
 .rule-num {
   color: #ff4d4d;
   font-weight: 800;
@@ -795,11 +790,6 @@ img {
   cursor: zoom-in;
   touch-action: manipulation;
   transition: transform 0.2s ease;
-}
-
-
-.gallery-photo .article-image {
-  aspect-ratio: auto;
 }
 
 .highlight {
@@ -1160,26 +1150,6 @@ img {
   border-bottom: none;
 }
 
-.license-result-label {
-  color: #9aa2b1;
-  font-size: 13px;
-}
-
-.license-result-value {
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: 600;
-  text-align: right;
-  overflow-wrap: anywhere;
-}
-
-.license-result-warning {
-  margin-top: 16px;
-  color: #ffb3b3;
-  font-size: 13px;
-  line-height: 1.5;
-}
-
 
 .reviews-header {
   display: flex;
@@ -1344,80 +1314,6 @@ img {
 .review-card:hover {
   border-color: rgba(77,159,255,.4);
   box-shadow: 0 10px 30px rgba(0,0,0,.25);
-}
-
-.gallery-section {
-  margin-top: 44px;
-}
-
-.gallery-list {
-  display: flex;
-  flex-direction: column;
-  gap: 22px;
-  margin-top: 18px;
-}
-
-.gallery-card {
-  background: rgba(255,255,255,0.05);
-  border: 1px solid rgba(255,255,255,0.12);
-  border-radius: 16px;
-  padding: 22px;
-  transition: border-color .3s ease, box-shadow .3s ease;
-}
-
-.gallery-card.highlight-flash {
-  animation: galleryHighlightPulse 2.2s ease;
-}
-
-@keyframes galleryHighlightPulse {
-  0% {
-    box-shadow: inset 0 0 0 rgba(255,77,77,0);
-  }
-  25% {
-    box-shadow: inset 6px 0 22px -8px rgba(255,77,77,0.9), inset -6px 0 22px -8px rgba(255,77,77,0.9);
-  }
-  100% {
-    box-shadow: inset 0 0 0 rgba(255,77,77,0);
-  }
-}
-
-.gallery-card-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 12px;
-  flex-wrap: wrap;
-  padding-bottom: 12px;
-  margin-bottom: 12px;
-  border-bottom: 1px solid rgba(255,255,255,0.08);
-}
-
-.gallery-title {
-  color: #ffffff;
-  font-size: 18px;
-  font-weight: 800;
-}
-
-.gallery-date {
-  color: #9aa2b1;
-  font-size: 13px;
-  white-space: nowrap;
-  padding-top: 3px;
-}
-
-.gallery-description {
-  color: #eef1f6;
-  font-size: 14.5px;
-  line-height: 1.7;
-  margin-bottom: 20px;
-}
-
-.gallery-paragraph {
-  margin-bottom: 10px;
-}
-
-.gallery-paragraph:last-child {
-  margin-bottom: 0;
 }
 
 
@@ -1638,8 +1534,6 @@ a.rent-btn svg,
   user-select: none;
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
-
-/* Повідомлення, коли за пошуком немає територій */
 .territories-empty {
     color: #94a3b8;
     text-align: center;
