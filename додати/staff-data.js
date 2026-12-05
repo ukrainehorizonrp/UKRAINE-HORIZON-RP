@@ -39,13 +39,7 @@ const staffData = {
         nick: "CAXAPOK_QUWI",
         telegram: "https://t.me/Drunov133767524269MedniyBik",
         avatar: "https://i.postimg.cc/6QS3Jyhr/no-Filter-(1).png"
-      },
-      {
-        name: "Адміністратор-Патрульний",
-        nick: "evvvyyvvv",
-        telegram: "https://t.me/Orlovskij_M",
-        avatar: "https://i.postimg.cc/yx8K2Y2V/image-(4).webp"
-      },
+      }
     ]
   },
   
@@ -58,12 +52,6 @@ const staffData = {
         nick: "Mykhailo_Zaya1",
         telegram: "https://t.me/void_21m",
         avatar: "https://i.postimg.cc/Gpdn68QC/image.webp"
-      },
-      {
-        name: "Суддя",
-        nick: "agency_roblox4",
-        telegram: "https://t.me/feqohe",
-        avatar: "https://i.postimg.cc/bYWcpFTq/image-(1).webp"
       },
       {
         name: "Державний Адвокат",
@@ -100,28 +88,36 @@ const staffData = {
     members: [
       {
         name: "Начальник НПУ",
-        nick: "artemMelnichenko2013",
-        telegram: "https://t.me/hosters_full",
-        avatar: "https://i.postimg.cc/N0S7TbSq/image-(18).webp"
-      },
-      {
-        name: "Голова ФАНТОМ",
-        nick: "BMW_M5F456",
-        telegram: "https://t.me/ministr_01",
-        avatar: "https://i.postimg.cc/VsX1ZppQ/image-(5).webp"
-      },
-      {
-        name: "Директор КОРД",
-        nick: "Den45bgg",
-        telegram: "https://t.me/byrylkabarabylkaimorskasvinaypom",
-        avatar: "https://i.postimg.cc/PxLXHdKh/image-(1).webp"
-      },
-      {
-        name: "Заступник Директора КОРД",
         nick: "ferd1358",
         telegram: "https://t.me/Asta943",
         avatar: "https://i.postimg.cc/FHrLHj3Q/image-(6).webp"
       },
+      {
+        name: "Заступник Начальника НПУ",
+        nick: "YTNEON_2",
+        telegram: "https://t.me/Crypto_otvetctvenniy",
+        avatar: "https://i.postimg.cc/9fvSnwCw/image.webp"
+      },
+      {
+        name: "Заступник Начальника НПУ",
+        nick: "BMW_M5F456",
+        telegram: "https://t.me/ministr_01",
+        avatar: "https://i.postimg.cc/VsX1ZppQ/image-(5).webp"
+      },
+
+    ]
+  },
+
+ SBY: {
+    title: "СБУ",
+    members: [
+      {
+        name: "Директор СБУ",
+        nick: "Den45bgg",
+        telegram: "https://t.me/byrylkabarabylkaimorskasvinaypom",
+        avatar: "https://i.postimg.cc/PxLXHdKh/image-(1).webp"
+      },
+
     ]
   },
 

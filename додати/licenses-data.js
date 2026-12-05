@@ -156,6 +156,21 @@ const licensesData = [
       type: "advocate",
       nick: "Huhaidjop",
      },
+     {
+      number: "15834",
+      type: "advocate",
+      nick: "oNe2z",
+     },
+     {
+      number: "15834",
+      type: "advocate",
+      nick: "oNe2z",
+     },
+     {
+      number: "16634",
+      type: "advocate",
+      nick: "53Maks53",
+     },
 
   // ==================== ЛІЦЕНЗІЇ НА МАФІЮ ====================
 
@@ -299,6 +314,24 @@ const licensesData = [
       number: "31234",
       type: "npu",
       nick: "GTxded",
+      rank: "Старший сержант поліції",
+     },
+     {
+      number: "35534",
+      type: "npu",
+      nick: "GTxded",
+      rank: "Старший сержант поліції",
+     },
+     {
+      number: "35234",
+      type: "npu",
+      nick: "KLOT6669",
+      rank: "Старший сержант поліції",
+     },
+     {
+      number: "32976",
+      type: "npu",
+      nick: "Dddrrrtttyykjhj",
       rank: "Старший сержант поліції",
      },
      {

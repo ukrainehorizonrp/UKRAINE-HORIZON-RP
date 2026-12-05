@@ -18,7 +18,7 @@ const territoriesData = [
     {
         title: "Територія біля другого моста + парк",
         image: "https://i.postimg.cc/qqKhbmj1/image-(1).webp",
-        owner: "XxsSashaxxjj",
+        owner: "XxsSashaxxjj орендувати квартиру @XxsSashaxxjj",
         startDate: "01.11.2026",
         endDate: "Назавжди",
         status: "Зайнята",
