@@ -157,7 +157,7 @@ const licensesData = [
       nick: "Huhaidjop",
      },
      {
-      number: "15834",
+      number: "15824",
       type: "advocate",
       nick: "oNe2z",
      },
