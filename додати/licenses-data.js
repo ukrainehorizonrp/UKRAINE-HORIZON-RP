@@ -171,6 +171,11 @@ const licensesData = [
       type: "advocate",
       nick: "53Maks53",
      },
+     {
+      number: "14772",
+      type: "advocate",
+      nick: "Auron_Doni",
+     },
 
   // ==================== ЛІЦЕНЗІЇ НА МАФІЮ ====================
 
