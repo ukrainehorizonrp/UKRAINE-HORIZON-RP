@@ -10,7 +10,7 @@ const territoriesData = [
     {
         title: "Тереторія біля ювелірного магазину",
         image: "https://i.postimg.cc/BbmGt4x7/image.webp",
-        owner: "Належить мафії Most Wanted",
+        owner: "Належить мафії GMP",
         startDate: "25.11.2026",
         endDate: "Назавжди",
         status: "Зайнята",

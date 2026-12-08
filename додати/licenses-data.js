@@ -183,8 +183,8 @@ const licensesData = [
      {
       number: "23333",
       type: "mafia",
-      mafiaName: "Most Wanted",
-      nick: "Borus_fed",
+      mafiaName: "GMP",
+      nick: "SIGMA2019827",
      },
 
      

@@ -23,7 +23,7 @@ const staffData = {
         avatar: "https://i.postimg.cc/Wbpfng5j/image-(3).webp"
       },
       {
-        name: "Середній Адміністратор",
+        name: "Заступник Головного Адміністратора",
         nick: "Makarmaka91",
         telegram: "https://t.me/zzerbin",
         avatar: "https://i.postimg.cc/SsvjvWcG/image-(5).webp"
@@ -54,12 +54,29 @@ const staffData = {
         avatar: "https://i.postimg.cc/Gpdn68QC/image.webp"
       },
       {
+        name: "Суддя",
+        nick: "agency_roblox4",
+        telegram: "https://t.me/feqohe",
+        avatar: "https://i.postimg.cc/7hK7GNG5/image-(7).webp"
+      },
+      {
         name: "Державний Адвокат",
         nick: "Huhaidjopy",
         telegram: "https://t.me/juggmydishhhh",
         avatar: "https://i.postimg.cc/T18zqKhC/image-(2).webp"
       },
-
+      {
+        name: "Державний Адвокат",
+        nick: "Raider6649",
+        telegram: "https://t.me/aleksandr201220 ",
+        avatar: "https://i.postimg.cc/ZKJVWfg4/image-(5).webp"
+      },
+      {
+        name: "Державний Адвокат",
+        nick: "kolopohv",
+        telegram: "https://t.me/KaiiroGlol ",
+        avatar: "https://i.postimg.cc/YSTdjtcY/image-(4).webp"
+      },
 
     ]
   },
@@ -78,6 +95,18 @@ const staffData = {
         nick: "Pit_uk",
         telegram: "https://t.me/Erorse",
         avatar: "https://i.postimg.cc/CKkZ4FbP/image-(2).webp"
+      },
+      {
+        name: "Уповноважений Кабінету Уряду у справах міста",
+        nick: "777ivan07",
+        telegram: "https://t.me/Bce_npocTo_cynep",
+        avatar: "https://i.postimg.cc/QdwtyzZL/image-(1).webp"
+      },
+      {
+        name: "Кабінету Уряду",
+        nick: "Caston08963",
+        telegram: "https://t.me/DolarsFromAmerica",
+        avatar: "https://i.postimg.cc/vBQdq7TH/image-(2).webp"
       },
 
     ]
@@ -112,10 +141,16 @@ const staffData = {
     title: "СБУ",
     members: [
       {
-        name: "Директор СБУ",
+        name: "Голова СБУ",
         nick: "Den45bgg",
         telegram: "https://t.me/byrylkabarabylkaimorskasvinaypom",
         avatar: "https://i.postimg.cc/PxLXHdKh/image-(1).webp"
+      },
+      {
+        name: "Заступник Голови СБУ",
+        nick: "artemMelnichenko2013",
+        telegram: "https://t.me/hosters_full",
+        avatar: "https://i.postimg.cc/Px9ntgKs/image-(3).webp"
       },
 
     ]
