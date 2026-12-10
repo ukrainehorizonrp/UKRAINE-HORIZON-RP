@@ -16,13 +16,13 @@ const staffData = {
         telegram: "https://t.me/sqw1zyxx",
         avatar: "https://i.postimg.cc/65ddY5R0/no-Filter.png"
       },
-        {
+      {
         name: "Допоміжник Заступника Власника Сервера",
         nick: "kolopohv",
         telegram: "https://t.me/KaiiroGlol",
         avatar: "https://i.postimg.cc/DZCtT3N4/no-Filter.png"
       },
-        {
+      {
         name: "Допоміжник Заступника Власника Сервера",
         nick: "BMW_M5F456",
         telegram: "https://t.me/ministr_01",
