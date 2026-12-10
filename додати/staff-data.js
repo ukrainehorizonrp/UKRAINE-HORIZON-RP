@@ -17,6 +17,12 @@ const staffData = {
         avatar: "https://i.postimg.cc/65ddY5R0/no-Filter.png"
       },
       {
+        name: "Допоміжник Заступника Власника сервера ",
+        nick: "kolopohv"
+       telegram: "https://t.me/KaiiroGlol",
+        avatar: "https://i.postimg.cc/DZCtT3N4/no-Filter.png"
+      },
+      {
         name: "Головний Адміністратор",
         nick: "Rechs10",
         telegram: "https://t.me/minon4ikRexi",
