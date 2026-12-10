@@ -21,6 +21,7 @@ const staffData = {
         nick: "kolopohv",
         telegram: "https://t.me/KaiiroGlol",
         avatar: "https://i.postimg.cc/DZCtT3N4/no-Filter.png"
+      },
         {
         name: "Допоміжник Заступника Власника Сервера",
         nick: "BMW_M5F456",
