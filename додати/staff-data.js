@@ -16,11 +16,16 @@ const staffData = {
         telegram: "https://t.me/sqw1zyxx",
         avatar: "https://i.postimg.cc/65ddY5R0/no-Filter.png"
       },
-      {
-        name: "Допоміжник Заступника Власника сервера ",
-        nick: "kolopohv"
-       telegram: "https://t.me/KaiiroGlol",
+        {
+        name: "Допоміжник Заступника Власника Сервера",
+        nick: "kolopohv",
+        telegram: "https://t.me/KaiiroGlol",
         avatar: "https://i.postimg.cc/DZCtT3N4/no-Filter.png"
+        {
+        name: "Допоміжник Заступника Власника Сервера",
+        nick: "BMW_M5F456",
+        telegram: "https://t.me/ministr_01",
+        avatar: "https://i.postimg.cc/VNS8k6jM/no-Filter-(1).png"
       },
       {
         name: "Головний Адміністратор",
@@ -41,7 +46,7 @@ const staffData = {
         avatar: "https://i.postimg.cc/QCJn5K4z/no-Filter.png"
       },
       {
-        name: "Адміністратор-Комунікатор",
+        name: "Середній Адміністратор",
         nick: "CAXAPOK_QUWI",
         telegram: "https://t.me/Drunov133767524269MedniyBik",
         avatar: "https://i.postimg.cc/6QS3Jyhr/no-Filter-(1).png"
