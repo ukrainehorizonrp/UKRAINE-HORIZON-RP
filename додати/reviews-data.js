@@ -9,7 +9,7 @@ const reviewsData = [
   },
     {
     nick: "sqw1zy_n7",
-    avatar: "https://i.postimg.cc/Y0QgBgcx/image-(3).webp",
+    avatar: "https://i.postimg.cc/65ddY5R0/no-Filter.png",
     text: "Найкращий RolePlay-сервер у EH, краще ви не знайдете. Легкі правила, добра адміністрація, усе саме найкраще на UH!,
     rating: 5,
     date: "10.12.2026"
