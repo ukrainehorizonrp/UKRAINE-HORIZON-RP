@@ -51,6 +51,12 @@ const staffData = {
         nick: "CAXAPOK_QUWI",
         telegram: "https://t.me/Drunov133767524269MedniyBik",
         avatar: "https://i.postimg.cc/6QS3Jyhr/no-Filter-(1).png"
+      },
+        {
+        name: "Адміністратор-Патрульний",
+        nick: "ROSTIKTHS",
+        telegram: "https://t.me/Mister_Pumasik",
+        avatar: "https://i.postimg.cc/vHVMyDtD/no-Filter-(2).png"
       }
     ]
   },
