@@ -34,9 +34,9 @@ const territoriesData = [
     {
         title: "Територія біля фермерського магазина",
         image: "https://i.postimg.cc/d1h4Qx4z/image-(12).webp",
-        owner: "Den45bgg та ferd1358",
-        startDate: "09.11.2026",
-        endDate: "09.12.2026",
+        owner: "Належить Службі Безпеки України",
+        startDate: "-",
+        endDate: "-",
         status: "Зайнята",
     },
     {
