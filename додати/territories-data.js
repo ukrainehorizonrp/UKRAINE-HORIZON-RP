@@ -1,17 +1,17 @@
 const territoriesData = [
     {
         title: "Територія біля фермерського магазина",
-        image: "https://i.postimg.cc/dt4nXJjF/photo-2026-10-29-23-29-49.webp",
+        image: "https://i.postimg.cc/x12KcCry/image.webp",
         owner: "Належить мафії CNx",
         startDate: "01.11.2026",
         endDate: "Назавжди",
         status: "Зайнята",
     },
     {
-        title: "Тереторія біля ювелірного магазину",
-        image: "https://i.postimg.cc/BbmGt4x7/image.webp",
-        owner: "Належить мафії GMP",
-        startDate: "25.11.2026",
+        title: "Територія біля фермерського магазина",
+        image: "https://i.postimg.cc/Njtgyygd/image-(1).webp",
+        owner: "Належить фракції СБУ",
+        startDate: "12.12.2026",
         endDate: "Назавжди",
         status: "Зайнята",
     },

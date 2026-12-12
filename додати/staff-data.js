@@ -1,6 +1,5 @@
 const staffData = {
 
-  // ==================== АДМІНІСТРАЦІЯ ====================
   administration: {
     title: "Адміністрація",
     members: [
@@ -9,24 +8,6 @@ const staffData = {
         nick: "Zoomsos123",
         telegram: "https://t.me/kitsuxen",
         avatar: "https://i.postimg.cc/Y0QgBgcx/image-(3).webp"
-      },
-      {
-        name: "Заступник Власника Сервера",
-        nick: "sqw1zy_n7",
-        telegram: "https://t.me/sqw1zyxx",
-        avatar: "https://i.postimg.cc/65ddY5R0/no-Filter.png"
-      },
-      {
-        name: "Допоміжник Заступника Власника Сервера",
-        nick: "kolopohv",
-        telegram: "https://t.me/KaiiroGlol",
-        avatar: "https://i.postimg.cc/DZCtT3N4/no-Filter.png"
-      },
-      {
-        name: "Допоміжник Заступника Власника Сервера",
-        nick: "BMW_M5F456",
-        telegram: "https://t.me/ministr_01",
-        avatar: "https://i.postimg.cc/VNS8k6jM/no-Filter-(1).png"
       },
       {
         name: "Головний Адміністратор",
@@ -61,7 +42,7 @@ const staffData = {
     ]
   },
   
-  // ==================== СУД ====================
+
   court: {
     title: "Суд",
     members: [
@@ -89,21 +70,16 @@ const staffData = {
         telegram: "https://t.me/aleksandr201220 ",
         avatar: "https://i.postimg.cc/ZKJVWfg4/image-(5).webp"
       },
-      {
-        name: "Державний Адвокат",
-        nick: "kolopohv",
-        telegram: "https://t.me/KaiiroGlol ",
-        avatar: "https://i.postimg.cc/YSTdjtcY/image-(4).webp"
-      },
+
 
     ]
   },
-  // ==================== ПРЕЗИДЕНТ ====================
+
   presik: {
     title: "Офіс президента",
     members: [
       {
-        name: "Президент",
+        name: "Президент сервера",
         nick: "3cy_77781046",
         telegram: "https://t.me/ISKODAI",
         avatar: "https://i.postimg.cc/kgy0DD58/image-(2).webp"
@@ -121,7 +97,7 @@ const staffData = {
         avatar: "https://i.postimg.cc/QdwtyzZL/image-(1).webp"
       },
       {
-        name: "Кабінету Уряду",
+        name: "Секретар Кабінету Уряду",
         nick: "Caston08963",
         telegram: "https://t.me/DolarsFromAmerica",
         avatar: "https://i.postimg.cc/vBQdq7TH/image-(2).webp"
@@ -129,31 +105,7 @@ const staffData = {
 
     ]
   },
-  // ==================== НПУ ====================
-  npu: {
-    title: "НПУ",
-    members: [
-      {
-        name: "Начальник НПУ",
-        nick: "ferd1358",
-        telegram: "https://t.me/Asta943",
-        avatar: "https://i.postimg.cc/FHrLHj3Q/image-(6).webp"
-      },
-      {
-        name: "Заступник Начальника НПУ",
-        nick: "YTNEON_2",
-        telegram: "https://t.me/Crypto_otvetctvenniy",
-        avatar: "https://i.postimg.cc/9fvSnwCw/image.webp"
-      },
-      {
-        name: "Заступник Начальника НПУ",
-        nick: "BMW_M5F456",
-        telegram: "https://t.me/ministr_01",
-        avatar: "https://i.postimg.cc/VsX1ZppQ/image-(5).webp"
-      },
 
-    ]
-  },
 
  SBY: {
     title: "СБУ",
@@ -174,7 +126,7 @@ const staffData = {
     ]
   },
 
-  // ==================== ІНШЕ ====================
+  
   another: {
     title: "Інше",
     members: [

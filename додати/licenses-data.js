@@ -92,7 +92,13 @@ const licensesData = [
       validFrom: "07.11.2026",
       validTo: "07.02.2027"
      },
-
+     {
+      number: "07584",
+      type: "weapon",
+      nick: "Huhaidjopy",
+      validFrom: "12.12.2026",
+      validTo: "12.03.2027"
+     },
 
   // ==================== ЛІЦЕНЗІЇ АДВОКАТА ====================
 
@@ -175,6 +181,16 @@ const licensesData = [
       number: "14772",
       type: "advocate",
       nick: "Auron_Doni",
+     },
+    {
+      number: "14292",
+      type: "advocate",
+      nick: "Raider6649",
+     },
+    {
+      number: "15662",
+      type: "advocate",
+      nick: "Huhaidjopy",
      },
 
   // ==================== ЛІЦЕНЗІЇ НА МАФІЮ ====================
