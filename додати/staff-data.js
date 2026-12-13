@@ -71,7 +71,7 @@ const staffData = {
         avatar: "https://i.postimg.cc/90zY0Dsh/image.webp"
       },
       {
-        name: "Суддя",
+        name: "Заступник Головного Судді",
         nick: "DariySmertnk",
         telegram: "https://t.me/dariysmertnk ",
         avatar: "https://i.postimg.cc/fy0S1m6d/image-(1).webp"
