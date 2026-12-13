@@ -818,13 +818,24 @@ function highlightText(text, query) {
   const nextBtn = document.getElementById("reviewNext");
 
   if (!reviewCard || !prevBtn || !nextBtn) return;
-  if (typeof reviewsData === "undefined" || reviewsData.length === 0) return;
+  const reviews = typeof reviewsData !== "undefined" && Array.isArray(reviewsData)
+    ? reviewsData.filter(review => review && typeof review.nick === "string" && typeof review.text === "string")
+    : [];
+  if (reviews.length === 0) {
+    reviewCard.innerHTML = '<p class="review-empty">Поки що немає відгуків.</p>';
+    prevBtn.disabled = true;
+    nextBtn.disabled = true;
+    return;
+  }
 
   let currentIndex = 0;
 
   function renderReview(index) {
-    const review = reviewsData[index];
-    const stars = "★".repeat(review.rating) + "☆".repeat(5 - review.rating);
+    const review = reviews[index];
+    const rating = Number.isFinite(Number(review.rating))
+      ? Math.min(5, Math.max(0, Math.round(Number(review.rating))))
+      : 0;
+    const stars = "★".repeat(rating) + "☆".repeat(5 - rating);
 
     reviewCard.style.animation = "none";
     void reviewCard.offsetWidth;
@@ -846,7 +857,7 @@ reviewCard.innerHTML = `
 
         <div class="review-right">
             <div class="review-stars">${stars}</div>
-            <div class="review-date">${review.date}</div>
+            <div class="review-date">${esc(review.date)}</div>
         </div>
 
     </div>
@@ -869,12 +880,12 @@ reviewCard.innerHTML = `
   }
 
   function goNext() {
-    currentIndex = (currentIndex + 1) % reviewsData.length;
+    currentIndex = (currentIndex + 1) % reviews.length;
     renderReview(currentIndex);
   }
 
   function goPrev() {
-    currentIndex = (currentIndex - 1 + reviewsData.length) % reviewsData.length;
+    currentIndex = (currentIndex - 1 + reviews.length) % reviews.length;
     renderReview(currentIndex);
   }
 

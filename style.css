@@ -1211,6 +1211,12 @@ img {
   min-width: 0;
 }
 
+.review-empty {
+  margin: 0;
+  color: #eef1f6;
+  text-align: center;
+}
+
 .review-header {
   display: flex;
   justify-content: space-between;
