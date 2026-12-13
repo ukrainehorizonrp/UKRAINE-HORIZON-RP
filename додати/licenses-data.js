@@ -192,6 +192,11 @@ const licensesData = [
       type: "advocate",
       nick: "Huhaidjopy",
      },
+     {
+      number: "1111",
+      type: "advocate",
+      nick: "Po_po171",
+     },
 
   // ==================== ЛІЦЕНЗІЇ НА МАФІЮ ====================
 
