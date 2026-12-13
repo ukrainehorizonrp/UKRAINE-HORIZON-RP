@@ -38,7 +38,7 @@ const staffData = {
         nick: "ROSTIKTHS",
         telegram: "https://t.me/Mister_Pumasik",
         avatar: "https://i.postimg.cc/vHVMyDtD/no-Filter-(2).png"
-      }
+      },
       {
         name: "Адміністратор-Патрульний",
         nick: "ferd1358",
