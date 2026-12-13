@@ -35,4 +35,11 @@ const reviewsData = [
     rating: 5,
     date: "7.10.2026"
   },
+  {
+    nick: "Po_po171",
+    avatar: "https://i.postimg.cc/QCJn5K4z/no-Filter.png",
+    text: "Я принял иуду! аЛАХАДААББАР (Пасхолко), мене тримають в темниці і заставляють робити сайт. ПАМАГІІІТЄЄЄЄ!!",
+    rating: 1,
+    date: "13.12.2026"
+  },
 ];
