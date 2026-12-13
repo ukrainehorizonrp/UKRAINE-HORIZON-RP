@@ -22,7 +22,7 @@ const staffData = {
         avatar: "https://i.postimg.cc/SsvjvWcG/image-(5).webp"
       },
       {
-        name: "Середній Адміністратор",
+        name: "Старший Адміністратор",
         nick: "Po_po171",
         telegram: "https://t.me/Fola1d",
         avatar: "https://i.postimg.cc/QCJn5K4z/no-Filter.png"
@@ -59,24 +59,31 @@ const staffData = {
         avatar: "https://i.postimg.cc/7hK7GNG5/image-(7).webp"
       },
       {
-        name: "Державний Адвокат",
-        nick: "Huhaidjopy",
-        telegram: "https://t.me/juggmydishhhh",
-        avatar: "https://i.postimg.cc/T18zqKhC/image-(2).webp"
+        name: "Суддя",
+        nick: "Gmmmf1224",
+        telegram: "https://t.me/Myra1274",
+        avatar: "https://i.postimg.cc/90zY0Dsh/image.webp"
       },
       {
-        name: "Державний Адвокат",
-        nick: "Raider6649",
-        telegram: "https://t.me/aleksandr201220 ",
-        avatar: "https://i.postimg.cc/ZKJVWfg4/image-(5).webp"
+        name: "Суддя",
+        nick: "DariySmertnk",
+        telegram: "https://t.me/dariysmertnk ",
+        avatar: "https://i.postimg.cc/fy0S1m6d/image-(1).webp"
       },
+      {
+        name: "Суддя",
+        nick: "CAMERA_MEN2014",
+        telegram: "https://t.me/BOSHKA_N1 ",
+        avatar: "https://i.postimg.cc/J0nChQ1Y/image-(2).webp"
+      },
+      
 
 
     ]
   },
 
   presik: {
-    title: "Офіс президента",
+    title: "Кабінет Уряду",
     members: [
       {
         name: "Президент сервера",
@@ -84,12 +91,7 @@ const staffData = {
         telegram: "https://t.me/ISKODAI",
         avatar: "https://i.postimg.cc/kgy0DD58/image-(2).webp"
       },
-      {
-        name: "Керівник Офісу Президента | Заступник Президента",
-        nick: "Pit_uk",
-        telegram: "https://t.me/Erorse",
-        avatar: "https://i.postimg.cc/CKkZ4FbP/image-(2).webp"
-      },
+      
       {
         name: "Уповноважений Кабінету Уряду у справах міста",
         nick: "777ivan07",
@@ -126,30 +128,5 @@ const staffData = {
     ]
   },
 
-  
-  another: {
-    title: "Інше",
-    members: [
-      {
-        name: "Стрімер",
-        nick: "34436euf",
-        telegram: "tg://user?id=7150369516",
-        avatar: "https://i.postimg.cc/pTGBpZG8/image.webp"
-      },
-      {
-        name: "Стрімер",
-        nick: "Yffgjjifh",
-        telegram: "https://t.me/Yarik4h",
-        avatar: "https://i.postimg.cc/9MmSC4QQ/image-(10).webp"
-      },
-      {
-        name: "Стрімер",
-        nick: "Dariysmertnk",
-        telegram: "https://t.me/dariysmertnk",
-        avatar: "https://i.postimg.cc/dtw9XM34/image-(11).webp"
-      },
-
-    ]
-  }
 
 };

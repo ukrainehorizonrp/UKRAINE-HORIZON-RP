@@ -24,12 +24,6 @@ const territoriesData = [
         status: "Зайнята",
     },
     {
-        title: "Територія біля фермерського магазина",
-        image: "https://i.postimg.cc/76tMpn4p/image-(11).webp",
-        owner: "Mykhailo_Zaya1",
-        startDate: "2026.11.20",
-        endDate: "2027.01.08",
-        status: "Зайнята",
     },
     {
         title: "Територія біля фермерського магазина",
