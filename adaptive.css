@@ -1,4 +1,4 @@
-/* --- Складані/дуже вузькі екрани --- */
+
 @media (max-width:320px){
 .hero{padding-top:68px!important;}
 .hero-text h1{font-size:1.35rem;}
@@ -29,7 +29,7 @@ height:34px;
 }
 }
 
-/* --- Телефони і малі планшети --- */
+
 @media (max-width:775px){
 .hero{
 flex-direction:column!important;
@@ -131,7 +131,7 @@ text-overflow:clip;
 max-width:100%;
 }
 
-/* Виправлення карток ролей */
+
 
 .staff-member{
 display:flex;
@@ -184,10 +184,9 @@ max-width:95%;
 max-height:80%;
 }
 
-/* Галерея спільноти на мобільних: показуємо тільки перше фото + кнопка "Показати більше" */
+
 }
 
-/* --- Великі телефони (Plus / Pro Max) --- */
 @media (min-width:481px) and (max-width:775px){
 .rules-grid,
 .roles-grid{
@@ -195,7 +194,7 @@ grid-template-columns:repeat(2,1fr);
 }
 }
 
-/* --- Вузькі планшети / малі ноутбуки --- */
+
 @media (min-width:776px){
 .hero{
 flex-wrap:nowrap;
@@ -213,7 +212,7 @@ min-width:320px;
 }
 }
 
-/* --- Планшети (iPad, Android) --- */
+
 @media (min-width:776px) and (max-width:1024px){
 .rules-grid,
 .roles-grid{
@@ -222,7 +221,7 @@ grid-template-columns:repeat(2,1fr);
 }
 
 
-/* --- Full HD --- */
+
 @media (min-width:1440px){
 .rules-grid,
 .roles-grid{
@@ -230,7 +229,6 @@ grid-template-columns:repeat(3,1fr);
 }
 }
 
-/* --- Великі монітори / 2K+ --- */
 @media (min-width:1920px){
 .hero-text{
 max-width:680px;
@@ -241,14 +239,14 @@ grid-template-columns:repeat(4,1fr);
 }
 }
 
-/* --- 4K --- */
+
 @media (min-width:2560px){
 html{
 font-size:18px;
 }
 }
 
-/* --- Galaxy Fold --- */
+
 @media (max-width:280px){
 .rules-grid,
 .roles-grid{
@@ -259,7 +257,7 @@ font-size:1.2rem;
 }
 }
 
-/* --- Альбомна орієнтація --- */
+
 @media (max-height:480px) and (orientation:landscape){
 .hero{
 padding-top:50px;
@@ -269,7 +267,7 @@ max-height:92vh;
 }
 }
 
-/* --- Тач-екрани --- */
+
 @media (hover:none) and (pointer:coarse){
 .tab-btn,
 .rule-card,
@@ -283,7 +281,7 @@ touch-action:manipulation;
 }
 }
 
-/* --- Safari (iPhone/iPad) --- */
+
 @supports (-webkit-touch-callout:none){
 
 body{
@@ -310,7 +308,7 @@ max-height:90dvh;
 
 }
 
-/* --- Firefox --- */
+
 @supports (-moz-appearance:none){
 
 .rule-card,
@@ -321,7 +319,6 @@ overflow:hidden;
 
 }
 
-/* ===================== Врахування вирізів iPhone (Safe Area) ===================== */
 .clock{
 top:max(20px,env(safe-area-inset-top));
 right:max(24px,env(safe-area-inset-right));
@@ -369,7 +366,6 @@ max-width:min(420px,100%);
 box-sizing:border-box;
 }
 
-/* ===================== Іконки + назви меню на середніх і вузьких екранах =====================*/
 
 @media (max-width:1150px){
 .menu-tabs{
@@ -431,9 +427,7 @@ text-align:center;
 }
 }
 
-/* ===================== Доповнення адаптації ===================== */
 
-/* Лічильник переглядів: safe-area, не наїжджає на ялинку/музику */
 #daily-views-counter{
 bottom:max(20px,env(safe-area-inset-bottom));
 right:max(20px,env(safe-area-inset-right));
@@ -447,12 +441,11 @@ font-size:12px;
 }
 }
 
-/* Відступ знизу, щоб лічильник не перекривав контент */
 .content{
 padding-bottom:max(56px,env(safe-area-inset-bottom));
 }
 
-/* Блоки розділів на телефонах */
+
 @media (max-width:775px){
 .tab-content{
 margin-left:max(10px,env(safe-area-inset-left));
@@ -467,7 +460,7 @@ justify-content:center;
 }
 }
 
-/* Пошук і поля вводу: без автозуму iOS, повна ширина */
+
 .text-input,
 #territories-search,
 .license-input,
@@ -484,7 +477,7 @@ font-size:16px;
 }
 }
 
-/* Території */
+
 .territory-card{
 min-width:0;
 }
@@ -507,7 +500,6 @@ flex:1 1 auto;
 }
 }
 
-/* Заголовок «Відгуки / Ліцензії» і кнопка поруч */
 .reviews-header{
 flex-wrap:wrap;
 gap:10px;
@@ -524,7 +516,6 @@ text-align:center;
 }
 }
 
-/* Модальні вікна: safe-area та висота з урахуванням панелей браузера */
 .modal-overlay{
 padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));
 }
@@ -537,7 +528,7 @@ max-height:88dvh;
 object-fit:contain;
 }
 
-/* Таблиці/код/зображення всередині статей не ламають ширину */
+
 .modal-body,
 .article-text,
 .organ-card{
@@ -554,14 +545,13 @@ max-width:100%;
 overflow-x:auto;
 }
 
-/* Тач-пристрої: підказки-тултіпи не потрібні (немає hover) */
+
 @media (hover:none){
 .tab-label{
 display:none;
 }
 }
 
-/* Годинник/таймер не перекриває заголовок на вузьких екранах */
 @media (max-width:480px){
 .clock{
 top:max(10px,env(safe-area-inset-top));
@@ -574,20 +564,7 @@ padding-top:84px!important;
 }
 }
 
-/* Менше анімацій для тих, хто їх вимкнув у системі */
-@media (prefers-reduced-motion:reduce){
-*,
-*::before,
-*::after{
-animation-duration:.01ms!important;
-animation-iteration-count:1!important;
-transition-duration:.01ms!important;
-scroll-behavior:auto!important;
-}
-}
 
-/* ===================== Довгі заголовки правил ===================== */
-/* Номер окремо, текст переноситься рівно під собою (без розриву слів і без номера в рядку) */
 .rule-card{
 align-items:flex-start;
 gap:10px;
