@@ -58,6 +58,12 @@ const staffData = {
         telegram: "https://t.me/void_21m",
         avatar: "https://i.postimg.cc/Gpdn68QC/image.webp"
       },
+       {
+        name: "Заступник Головного Судді",
+        nick: "DariySmertnk",
+        telegram: "https://t.me/dariysmertnk ",
+        avatar: "https://i.postimg.cc/fy0S1m6d/image-(1).webp"
+      },
       {
         name: "Суддя",
         nick: "agency_roblox4",
@@ -69,12 +75,6 @@ const staffData = {
         nick: "Gmmmf1224",
         telegram: "https://t.me/Myra1274",
         avatar: "https://i.postimg.cc/90zY0Dsh/image.webp"
-      },
-      {
-        name: "Заступник Головного Судді",
-        nick: "DariySmertnk",
-        telegram: "https://t.me/dariysmertnk ",
-        avatar: "https://i.postimg.cc/fy0S1m6d/image-(1).webp"
       },
       {
         name: "Суддя",
