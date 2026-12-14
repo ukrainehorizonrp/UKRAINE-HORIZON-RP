@@ -1,7 +1,7 @@
 const territoriesData = [
     {
         title: "Територія біля фермерського магазина",
-        image: "https://i.postimg.cc/x12KcCry/image.webp",
+        image: "https://i.postimg.cc/c4L7JXrY/image-(1).webp",
         owner: "Належить мафії CNx",
         startDate: "01.11.2026",
         endDate: "Назавжди",
@@ -22,8 +22,6 @@ const territoriesData = [
         startDate: "01.11.2026",
         endDate: "Назавжди",
         status: "Зайнята",
-    },
-    {
     },
     {
         title: "Територія біля фермерського магазина",

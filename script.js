@@ -219,7 +219,7 @@ function highlightText(text, query) {
       const card = document.createElement("div");
       card.className = "rule-card";
       card.dataset.number = rule.number;
-      card.innerHTML = `<span class="rule-num">${rule.number}</span> ${rule.title}`;
+      card.innerHTML = `<span class="rule-num">${rule.number}</span><span class="rule-title">${rule.title}</span>`;
       card.addEventListener("click", () => openRuleModal(rule, null));
       rulesGrid.appendChild(card);
       cards.push(card);
@@ -618,7 +618,7 @@ function highlightText(text, query) {
       const card = document.createElement("div");
       card.className = "rule-card";
       card.dataset.number = rule.number;
-      card.innerHTML = `<span class="rule-num">${rule.number}</span> ${rule.title}`;
+      card.innerHTML = `<span class="rule-num">${rule.number}</span><span class="rule-title">${rule.title}</span>`;
       card.addEventListener("click", () => openCodeArticleModal(rule, null));
       codesGrid.appendChild(card);
       cards.push(card);

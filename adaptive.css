@@ -430,3 +430,182 @@ gap:10px;
 text-align:center;
 }
 }
+
+/* ===================== Доповнення адаптації ===================== */
+
+/* Лічильник переглядів: safe-area, не наїжджає на ялинку/музику */
+#daily-views-counter{
+bottom:max(20px,env(safe-area-inset-bottom));
+right:max(20px,env(safe-area-inset-right));
+}
+@media (max-width:600px){
+#daily-views-counter{
+bottom:max(12px,env(safe-area-inset-bottom));
+right:max(10px,env(safe-area-inset-right));
+padding:6px 11px;
+font-size:12px;
+}
+}
+
+/* Відступ знизу, щоб лічильник не перекривав контент */
+.content{
+padding-bottom:max(56px,env(safe-area-inset-bottom));
+}
+
+/* Блоки розділів на телефонах */
+@media (max-width:775px){
+.tab-content{
+margin-left:max(10px,env(safe-area-inset-left));
+margin-right:max(10px,env(safe-area-inset-right));
+padding:16px 14px;
+}
+.tab-content h2{
+font-size:1.35rem;
+}
+.menu-tabs{
+justify-content:center;
+}
+}
+
+/* Пошук і поля вводу: без автозуму iOS, повна ширина */
+.text-input,
+#territories-search,
+.license-input,
+.license-select{
+width:100%;
+max-width:100%;
+}
+@media (max-width:775px){
+.text-input,
+#territories-search,
+.license-input,
+.license-select{
+font-size:16px;
+}
+}
+
+/* Території */
+.territory-card{
+min-width:0;
+}
+.territory-info,
+.territory-title,
+.territory-details{
+min-width:0;
+overflow-wrap:anywhere;
+}
+.territory-img{
+max-width:100%;
+object-fit:cover;
+}
+@media (max-width:600px){
+.territory-actions{
+width:100%;
+}
+.rent-btn{
+flex:1 1 auto;
+}
+}
+
+/* Заголовок «Відгуки / Ліцензії» і кнопка поруч */
+.reviews-header{
+flex-wrap:wrap;
+gap:10px;
+}
+@media (max-width:600px){
+.reviews-header{
+flex-direction:column;
+align-items:stretch;
+text-align:center;
+}
+.leave-review-btn{
+width:100%;
+text-align:center;
+}
+}
+
+/* Модальні вікна: safe-area та висота з урахуванням панелей браузера */
+.modal-overlay{
+padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));
+}
+.modal-box{
+max-width:100%;
+}
+.image-lightbox img{
+max-width:96vw;
+max-height:88dvh;
+object-fit:contain;
+}
+
+/* Таблиці/код/зображення всередині статей не ламають ширину */
+.modal-body,
+.article-text,
+.organ-card{
+overflow-wrap:anywhere;
+}
+.modal-body img,
+.organ-card img{
+max-width:100%;
+height:auto;
+}
+.modal-body table{
+display:block;
+max-width:100%;
+overflow-x:auto;
+}
+
+/* Тач-пристрої: підказки-тултіпи не потрібні (немає hover) */
+@media (hover:none){
+.tab-label{
+display:none;
+}
+}
+
+/* Годинник/таймер не перекриває заголовок на вузьких екранах */
+@media (max-width:480px){
+.clock{
+top:max(10px,env(safe-area-inset-top));
+right:max(10px,env(safe-area-inset-right));
+padding:6px 10px;
+font-size:12px;
+}
+.hero{
+padding-top:84px!important;
+}
+}
+
+/* Менше анімацій для тих, хто їх вимкнув у системі */
+@media (prefers-reduced-motion:reduce){
+*,
+*::before,
+*::after{
+animation-duration:.01ms!important;
+animation-iteration-count:1!important;
+transition-duration:.01ms!important;
+scroll-behavior:auto!important;
+}
+}
+
+/* ===================== Довгі заголовки правил ===================== */
+/* Номер окремо, текст переноситься рівно під собою (без розриву слів і без номера в рядку) */
+.rule-card{
+align-items:flex-start;
+gap:10px;
+text-align:left;
+}
+.rule-card .rule-num{
+flex:0 0 auto;
+margin-right:0;
+white-space:nowrap;
+overflow-wrap:normal;
+word-break:normal;
+}
+.rule-card .rule-title{
+flex:1 1 auto;
+min-width:0;
+overflow-wrap:break-word;
+word-break:normal;
+hyphens:auto;
+text-wrap:balance;
+line-height:1.35;
+}
