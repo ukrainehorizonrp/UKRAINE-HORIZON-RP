@@ -82,19 +82,25 @@ const staffData = {
         telegram: "https://t.me/BOSHKA_N1 ",
         avatar: "https://i.postimg.cc/J0nChQ1Y/image-(2).webp"
       },
+      {
+        name: "Суддя",
+        nick: "DoggyGames_TV24",
+        telegram: "https://t.me/Doggy_Arrrr ",
+        avatar: "https://i.postimg.cc/7hzR940F/image-(4).webp"
+      },
       
 
 
     ]
   },
 
-  presik: {
+  presk: {
     title: "Кабінет Уряду",
     members: [
       {
         name: "Президент сервера",
         nick: "3cy_77781046",
-        telegram: "https://t.me/ISKODAI",
+        itelegram: "https://t.me/ISKODAI",
         avatar: "https://i.postimg.cc/kgy0DD58/image-(2).webp"
       },
       
