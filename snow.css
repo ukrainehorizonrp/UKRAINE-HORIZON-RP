@@ -4,5 +4,4 @@
 .bg{background-image:linear-gradient(rgba(4,7,14,.3),rgba(4,7,14,.5)),url(bg.webp);background-size:cover;background-position:center;background-repeat:no-repeat}
 
 
-/* без blur за панелями: майже непомітно, але менше навантаження на відеокарту */
 .join-box,.tab-btn,.tab-content,#daily-views-counter{-webkit-backdrop-filter:none;backdrop-filter:none}

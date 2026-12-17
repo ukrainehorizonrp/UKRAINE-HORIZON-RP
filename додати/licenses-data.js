@@ -86,7 +86,7 @@ const licensesData = [
       validTo: "01.02.2027"
      },
      {
-      number: "11111",
+      number: "04411",
       type: "weapon",
       nick: "Po_po171",
       validFrom: "07.11.2026",
@@ -212,6 +212,13 @@ const licensesData = [
       mafiaName: "GMP",
       nick: "SIGMA2019827",
      },
+     {
+      number: "20222",
+      type: "mafia",
+      mafiaName: "ТЦК",
+      nick: "Dddrrrtttyykjhj",
+     },
+
 
 ];
 

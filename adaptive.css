@@ -1,4 +1,4 @@
-/* --- Складані/дуже вузькі екрани --- */
+
 @media (max-width:320px){
 .hero{padding-top:68px!important;}
 .hero-text h1{font-size:1.35rem;}
@@ -29,7 +29,7 @@ height:34px;
 }
 }
 
-/* --- Телефони і малі планшети --- */
+
 @media (max-width:775px){
 .hero{
 flex-direction:column!important;
@@ -131,7 +131,7 @@ text-overflow:clip;
 max-width:100%;
 }
 
-/* Виправлення карток ролей */
+
 
 .staff-member{
 display:flex;
@@ -184,10 +184,9 @@ max-width:95%;
 max-height:80%;
 }
 
-/* Галерея спільноти на мобільних: показуємо тільки перше фото + кнопка "Показати більше" */
+
 }
 
-/* --- Великі телефони (Plus / Pro Max) --- */
 @media (min-width:481px) and (max-width:775px){
 .rules-grid,
 .roles-grid{
@@ -195,7 +194,7 @@ grid-template-columns:repeat(2,1fr);
 }
 }
 
-/* --- Вузькі планшети / малі ноутбуки --- */
+
 @media (min-width:776px){
 .hero{
 flex-wrap:nowrap;
@@ -213,7 +212,7 @@ min-width:320px;
 }
 }
 
-/* --- Планшети (iPad, Android) --- */
+
 @media (min-width:776px) and (max-width:1024px){
 .rules-grid,
 .roles-grid{
@@ -222,7 +221,7 @@ grid-template-columns:repeat(2,1fr);
 }
 
 
-/* --- Full HD --- */
+
 @media (min-width:1440px){
 .rules-grid,
 .roles-grid{
@@ -230,7 +229,6 @@ grid-template-columns:repeat(3,1fr);
 }
 }
 
-/* --- Великі монітори / 2K+ --- */
 @media (min-width:1920px){
 .hero-text{
 max-width:680px;
@@ -241,14 +239,14 @@ grid-template-columns:repeat(4,1fr);
 }
 }
 
-/* --- 4K --- */
+
 @media (min-width:2560px){
 html{
 font-size:18px;
 }
 }
 
-/* --- Galaxy Fold --- */
+
 @media (max-width:280px){
 .rules-grid,
 .roles-grid{
@@ -259,7 +257,7 @@ font-size:1.2rem;
 }
 }
 
-/* --- Альбомна орієнтація --- */
+
 @media (max-height:480px) and (orientation:landscape){
 .hero{
 padding-top:50px;
@@ -269,7 +267,7 @@ max-height:92vh;
 }
 }
 
-/* --- Тач-екрани --- */
+
 @media (hover:none) and (pointer:coarse){
 .tab-btn,
 .rule-card,
@@ -283,7 +281,7 @@ touch-action:manipulation;
 }
 }
 
-/* --- Safari (iPhone/iPad) --- */
+
 @supports (-webkit-touch-callout:none){
 
 body{
@@ -310,7 +308,7 @@ max-height:90dvh;
 
 }
 
-/* --- Firefox --- */
+
 @supports (-moz-appearance:none){
 
 .rule-card,
@@ -321,7 +319,6 @@ overflow:hidden;
 
 }
 
-/* ===================== Врахування вирізів iPhone (Safe Area) ===================== */
 .clock{
 top:max(20px,env(safe-area-inset-top));
 right:max(24px,env(safe-area-inset-right));
@@ -369,7 +366,6 @@ max-width:min(420px,100%);
 box-sizing:border-box;
 }
 
-/* ===================== Іконки + назви меню на середніх і вузьких екранах =====================*/
 
 @media (max-width:1150px){
 .menu-tabs{
@@ -429,4 +425,164 @@ align-items:stretch;
 gap:10px;
 text-align:center;
 }
+}
+
+
+#daily-views-counter{
+bottom:max(20px,env(safe-area-inset-bottom));
+right:max(20px,env(safe-area-inset-right));
+}
+@media (max-width:600px){
+#daily-views-counter{
+bottom:max(12px,env(safe-area-inset-bottom));
+right:max(10px,env(safe-area-inset-right));
+padding:6px 11px;
+font-size:12px;
+}
+}
+
+.content{
+padding-bottom:max(56px,env(safe-area-inset-bottom));
+}
+
+
+@media (max-width:775px){
+.tab-content{
+margin-left:max(10px,env(safe-area-inset-left));
+margin-right:max(10px,env(safe-area-inset-right));
+padding:16px 14px;
+}
+.tab-content h2{
+font-size:1.35rem;
+}
+.menu-tabs{
+justify-content:center;
+}
+}
+
+
+.text-input,
+#territories-search,
+.license-input,
+.license-select{
+width:100%;
+max-width:100%;
+}
+@media (max-width:775px){
+.text-input,
+#territories-search,
+.license-input,
+.license-select{
+font-size:16px;
+}
+}
+
+
+.territory-card{
+min-width:0;
+}
+.territory-info,
+.territory-title,
+.territory-details{
+min-width:0;
+overflow-wrap:anywhere;
+}
+.territory-img{
+max-width:100%;
+object-fit:cover;
+}
+@media (max-width:600px){
+.territory-actions{
+width:100%;
+}
+.rent-btn{
+flex:1 1 auto;
+}
+}
+
+.reviews-header{
+flex-wrap:wrap;
+gap:10px;
+}
+@media (max-width:600px){
+.reviews-header{
+flex-direction:column;
+align-items:stretch;
+text-align:center;
+}
+.leave-review-btn{
+width:100%;
+text-align:center;
+}
+}
+
+.modal-overlay{
+padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));
+}
+.modal-box{
+max-width:100%;
+}
+.image-lightbox img{
+max-width:96vw;
+max-height:88dvh;
+object-fit:contain;
+}
+
+
+.modal-body,
+.article-text,
+.organ-card{
+overflow-wrap:anywhere;
+}
+.modal-body img,
+.organ-card img{
+max-width:100%;
+height:auto;
+}
+.modal-body table{
+display:block;
+max-width:100%;
+overflow-x:auto;
+}
+
+
+@media (hover:none){
+.tab-label{
+display:none;
+}
+}
+
+@media (max-width:480px){
+.clock{
+top:max(10px,env(safe-area-inset-top));
+right:max(10px,env(safe-area-inset-right));
+padding:6px 10px;
+font-size:12px;
+}
+.hero{
+padding-top:84px!important;
+}
+}
+
+
+.rule-card{
+align-items:flex-start;
+gap:10px;
+text-align:left;
+}
+.rule-card .rule-num{
+flex:0 0 auto;
+margin-right:0;
+white-space:nowrap;
+overflow-wrap:normal;
+word-break:normal;
+}
+.rule-card .rule-title{
+flex:1 1 auto;
+min-width:0;
+overflow-wrap:break-word;
+word-break:normal;
+hyphens:auto;
+text-wrap:balance;
+line-height:1.35;
 }
