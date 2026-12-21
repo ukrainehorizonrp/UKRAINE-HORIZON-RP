@@ -26,17 +26,17 @@ const territoriesData = [
     {
         title: "Територія біля фермерського магазина",
         image: "https://i.postimg.cc/d1h4Qx4z/image-(12).webp",
-        owner: "Належить Службі Безпеки України",
-        startDate: "-",
-        endDate: "-",
+        owner: "Mykhailo_Zaya1",
+        startDate: "21.12.2026",
+        endDate: "31.01.2027",
         status: "Зайнята",
     },
     {
         title: "Територія біля фермерського магазина",
         image: "https://i.postimg.cc/jSRcn5Mz/image-(13).webp",
-        owner: "-",
-        startDate: "",
-        endDate: "",
+        owner: "Gmmmf1224",
+        startDate: "21.12.2026",
+        endDate: "25.01.2027",
         status: "Вільна",
     },
     {
@@ -138,10 +138,10 @@ const territoriesData = [
     {
         title: "Територія біля автосалону",
         image: "https://i.postimg.cc/pXCGZzh4/image-(26).webp",
-        owner: "-",
-        startDate: "",
-        endDate: "",
-        status: "Вільна",
+        owner: "DoggyGames_TV24",
+        startDate: "21.12.2026",
+        endDate: "21.02.2027",
+        status: "Зайнята",
     },
     {
         title: "Територія біля автосалону",

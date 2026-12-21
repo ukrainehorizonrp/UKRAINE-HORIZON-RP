@@ -7,7 +7,7 @@ const staffData = {
         name: "Власник Сервера",
         nick: "Zoomsos123",
         telegram: "https://t.me/kitsuxen",
-        avatar: "https://i.postimg.cc/Y0QgBgcx/image-(3).webp"
+        avatar: "https://i.postimg.cc/X7FhC5Q8/image-(2).webp"
       },
       {
         name: "Головний Адміністратор",
@@ -28,12 +28,6 @@ const staffData = {
         avatar: "https://i.postimg.cc/QCJn5K4z/no-Filter.png"
       },
       {
-        name: "Середній Адміністратор",
-        nick: "CAXAPOK_QUWI",
-        telegram: "https://t.me/Drunov133767524269MedniyBik",
-        avatar: "https://i.postimg.cc/6QS3Jyhr/no-Filter-(1).png"
-      },
-        {
         name: "Адміністратор-Патрульний",
         nick: "ROSTIKTHS",
         telegram: "https://t.me/Mister_Pumasik",
@@ -48,6 +42,25 @@ const staffData = {
     ]
   },
   
+  Prosecution : {
+    title: "Прокуратура",
+    members: [
+      {
+        name: "Генеральний прокурор",
+        nick: "agency_roblox4",
+        telegram: "https://t.me/feqohe",
+        avatar: "https://i.postimg.cc/PJdHRM3z/image.webp"
+      },
+      {
+        name: "Заступник Генерального прокурора",
+        nick: "YTNEON_2",
+        telegram: "https://t.me/crypto_otvetctvenniy",
+        avatar: "https://i.postimg.cc/PJdHRM3z/image.webp"
+      },
+
+
+     ]
+  },
 
   court: {
     title: "Суд",
@@ -59,7 +72,7 @@ const staffData = {
         avatar: "https://i.postimg.cc/Gpdn68QC/image.webp"
       },
        {
-        name: "Заступник Головного Судді",
+        name: "Суддя",
         nick: "DariySmertnk",
         telegram: "https://t.me/dariysmertnk ",
         avatar: "https://i.postimg.cc/fy0S1m6d/image-(1).webp"
@@ -79,10 +92,15 @@ const staffData = {
       {
         name: "Суддя",
         nick: "CAMERA_MEN2014",
-        telegram: "https://t.me/BOSHKA_N1 ",
+        telegram: "https://t.me/BOSHKA_N1",
         avatar: "https://i.postimg.cc/J0nChQ1Y/image-(2).webp"
       },
-      
+      {
+        name: "Суддя",
+        nick: "CAXAPOK_5685rb",
+        telegram: "https://t.me/K0VBACA",
+        avatar: "https://i.postimg.cc/QxWmzr7Q/image-(1).webp"
+      }, 
 
 
     ]
@@ -91,25 +109,6 @@ const staffData = {
   presik: {
     title: "Кабінет Уряду",
     members: [
-      {
-        name: "Президент сервера",
-        nick: "3cy_77781046",
-        telegram: "https://t.me/ISKODAI",
-        avatar: "https://i.postimg.cc/kgy0DD58/image-(2).webp"
-      },
-      
-      {
-        name: "Уповноважений Кабінету Уряду у справах міста",
-        nick: "777ivan07",
-        telegram: "https://t.me/Bce_npocTo_cynep",
-        avatar: "https://i.postimg.cc/QdwtyzZL/image-(1).webp"
-      },
-      {
-        name: "Секретар Кабінету Уряду",
-        nick: "Caston08963",
-        telegram: "https://t.me/DolarsFromAmerica",
-        avatar: "https://i.postimg.cc/vBQdq7TH/image-(2).webp"
-      },
 
     ]
   },

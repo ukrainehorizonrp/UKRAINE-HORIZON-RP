@@ -39,7 +39,15 @@ const reviewsData = [
     nick: "Po_po171",
     avatar: "https://i.postimg.cc/QCJn5K4z/no-Filter.png",
     text: "Я принял иуду! аЛАХАДААББАР (Пасхолко), мене тримають в темниці і заставляють робити сайт. ПАМАГІІІТЄЄЄЄ!!",
-    rating: 1,
+    rating: 5,
     date: "13.12.2026"
   },
+  {
+    nick: "777ivan07",
+    avatar: "https://i.postimg.cc/7LLmmJnq/image-(3).webp",
+    text: "Сервер росте просто на очах! Дуже ввічливе та дружнє ком'юніті. Окрема подяка нашому прекрасному царю — засновнику сервера!",
+    rating: 5,
+    date: "21.12.2026"
+  },
+  
 ];

@@ -99,6 +99,20 @@ const licensesData = [
       validFrom: "12.12.2026",
       validTo: "12.03.2027"
      },
+     {
+      number: "05384",
+      type: "weapon",
+      nick: "Yffgjjifh",
+      validFrom: "21.12.2026",
+      validTo: "21.03.2027"
+     },
+     {
+      number: "39845",
+      type: "weapon",
+      nick: "YTNEON_2",
+      validFrom: "21.12.2026",
+      validTo: "21.03.2027"
+     },
 
   // ==================== ЛІЦЕНЗІЇ АДВОКАТА ====================
 
