@@ -207,9 +207,14 @@ const licensesData = [
       nick: "Huhaidjopy",
      },
      {
-      number: "1111",
+      number: "18439",
       type: "advocate",
       nick: "Po_po171",
+     },
+     {
+      number: "19473",
+      type: "advocate",
+      nick: "kolopohv",
      },
 
   // ==================== ЛІЦЕНЗІЇ НА МАФІЮ ====================

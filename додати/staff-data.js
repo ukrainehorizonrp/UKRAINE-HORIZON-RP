@@ -40,26 +40,7 @@ const staffData = {
         avatar: "https://i.postimg.cc/QtD0SNwF/image-(3).webp"
       },
     ]
-  },
-  
-  Prosecution : {
-    title: "Прокуратура",
-    members: [
-      {
-        name: "Генеральний прокурор",
-        nick: "agency_roblox4",
-        telegram: "https://t.me/feqohe",
-        avatar: "https://i.postimg.cc/PJdHRM3z/image.webp"
-      },
-      {
-        name: "Заступник Генерального прокурора",
-        nick: "YTNEON_2",
-        telegram: "https://t.me/crypto_otvetctvenniy",
-        avatar: "https://i.postimg.cc/PJdHRM3z/image.webp"
-      },
 
-
-     ]
   },
 
   court: {
@@ -79,21 +60,9 @@ const staffData = {
       },
       {
         name: "Суддя",
-        nick: "agency_roblox4",
-        telegram: "https://t.me/feqohe",
-        avatar: "https://i.postimg.cc/7hK7GNG5/image-(7).webp"
-      },
-      {
-        name: "Суддя",
         nick: "Gmmmf1224",
         telegram: "https://t.me/Myra1274",
         avatar: "https://i.postimg.cc/90zY0Dsh/image.webp"
-      },
-      {
-        name: "Суддя",
-        nick: "CAMERA_MEN2014",
-        telegram: "https://t.me/BOSHKA_N1",
-        avatar: "https://i.postimg.cc/J0nChQ1Y/image-(2).webp"
       },
       {
         name: "Суддя",
@@ -101,9 +70,34 @@ const staffData = {
         telegram: "https://t.me/K0VBACA",
         avatar: "https://i.postimg.cc/QxWmzr7Q/image-(1).webp"
       }, 
-
-
+      {
+        name: "Суддя",
+        nick: "DoggyGames_TV24",
+        telegram: "https://t.me/Doggy_Arrrr ",
+        avatar: "https://i.postimg.cc/nLFR26S0/image-(5).webp"
+      }, 
+        
     ]
+
+  },
+    Prosecution : {
+    title: "Прокуратура",
+    members: [
+      {
+        name: "Генеральний прокурор",
+        nick: "agency_roblox4",
+        telegram: "https://t.me/feqohe",
+        avatar: "https://i.postimg.cc/PJdHRM3z/image.webp"
+      },
+      {
+        name: "Заступник Генерального прокурора",
+        nick: "YTNEON_2",
+        telegram: "https://t.me/crypto_otvetctvenniy",
+        avatar: "https://i.postimg.cc/PJdHRM3z/image.webp"
+      },
+
+     ]
+
   },
 
   presik: {
