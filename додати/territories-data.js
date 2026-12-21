@@ -8,7 +8,7 @@ const territoriesData = [
         status: "Зайнята",
     },
     {
-        title: "Територія біля 2 кілця",
+        title: "Територія біля третього кілця",
         image: "https://i.postimg.cc/8k76Wt4k/image-(6).webp",
         owner: "Належить фракції Прокуратура",
         startDate: "21.12.2026",
