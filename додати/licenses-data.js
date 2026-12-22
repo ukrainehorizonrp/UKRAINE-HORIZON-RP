@@ -6,7 +6,7 @@ const licensesData = [
       type: "weapon",
       nick: "agency_roblox4",
       validFrom: "20.09.2026",
-      validTo: "20.12.2026"
+      validTo: "20.01.2027"
      },
      {
       number: "09436",
