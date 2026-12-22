@@ -131,7 +131,7 @@ const licensesData = [
       number: "08484",
       type: "weapon",
       nick: "Borus_fed",
-      validFrom: "22.01.2026",
+      validFrom: "22.12.2026",
       validTo: "22.01.2027"
      },
 
