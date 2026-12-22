@@ -93,7 +93,7 @@ const staffData = {
         name: "Заступник Генерального прокурора",
         nick: "YTNEON_2",
         telegram: "https://t.me/crypto_otvetctvenniy",
-        avatar: "https://i.postimg.cc/PJdHRM3z/image.webp"
+        avatar: "https://tr.rbxcdn.com/30DAY-Avatar-C360CCEA24C80BA55C28E4AE7D978111-Png/720/720/Avatar/Webp/noFilter"
       },
 
      ]
