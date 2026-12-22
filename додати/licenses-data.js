@@ -120,6 +120,20 @@ const licensesData = [
       validFrom: "22.12.2026",
       validTo: "22.01.2027"
      },
+   {
+      number: "37282",
+      type: "weapon",
+      nick: "matviy_sannytskyy",
+      validFrom: "22.12.2026",
+      validTo: "22.01.2027"
+     },
+   {
+      number: "08484",
+      type: "weapon",
+      nick: "Borus_fed",
+      validFrom: "22.01.2026",
+      validTo: "22.01.2027"
+     },
 
   // ==================== ЛІЦЕНЗІЇ АДВОКАТА ====================
 
