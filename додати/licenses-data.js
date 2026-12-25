@@ -141,6 +141,13 @@ const licensesData = [
       validFrom: "25.12.2026",
       validTo: "25.03.2027"
      },
+     {
+      number: "06645",
+      type: "weapon",
+      nick: "itz_raose",
+      validFrom: "25.12.2026",
+      validTo: "25.03.2027"
+     },
 
   // ==================== ЛІЦЕНЗІЇ АДВОКАТА ====================
 
@@ -244,6 +251,11 @@ const licensesData = [
       type: "advocate",
       nick: "kolopohv",
      },
+     {
+      number: "17873",
+      type: "advocate",
+      nick: "itz_raose",
+     },
 
   // ==================== ЛІЦЕНЗІЇ НА МАФІЮ ====================
 
@@ -253,8 +265,12 @@ const licensesData = [
       mafiaName: "CNx",
       nick: "SIGMA2019827",
      },
-
-
+     {
+      number: "26640",
+      type: "mafia",
+      mafiaName: "тести",
+      nick: "itz_raose",
+     },
 
 ];
 
