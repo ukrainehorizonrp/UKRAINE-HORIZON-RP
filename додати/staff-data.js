@@ -132,6 +132,17 @@ const staffData = {
 
     ]
   },
+  another: {
+    title: "Інші",
+    members: [
+      {
+        name: "Технічний Адміністратор Сервера",
+        nick: "itz_raose",
+        telegram: "https://t.me/ob1zyan",
+        avatar: "https://i.postimg.cc/q7cXX06z/image-(9).webp"
+      },
 
+    ]
+  },
 
 };
