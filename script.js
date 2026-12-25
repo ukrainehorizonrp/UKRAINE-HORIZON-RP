@@ -708,7 +708,50 @@ function highlightText(text, query) {
     });
   }
 
+  function dayNumber(y, m, d) {
+    return Date.UTC(y, m - 1, d) / 86400000;
+  }
+
+  function kyivToday() {
+    const p = {};
+    new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/Kyiv",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+    return dayNumber(+p.year, +p.month, +p.day);
+  }
+
+  function parseDate(text) {
+    const m = /^(\d{2})\.(\d{2})\.(\d{4})$/.exec(String(text || "").trim());
+    if (!m) return null;
+    const n = dayNumber(+m[3], +m[2], +m[1]);
+    const check = new Date(n * 86400000);
+    return check.getUTCDate() === +m[1] && check.getUTCMonth() === +m[2] - 1 ? n : null;
+  }
+
+  function licenseState(lic) {
+   
+    if (!lic.validFrom && !lic.validTo) return { ok: true, text: "Ліцензія дійсна" };
+
+    const from = parseDate(lic.validFrom);
+    const to = parseDate(lic.validTo);
+    if (from === null || to === null) {
+      console.warn(`Неправильна дата в ліцензії "${lic.number}". Перевір licenses-data.js`);
+      return { ok: false, text: "Помилка в даті ліцензії" };
+    }
+
+    const today = kyivToday();
+    if (today > to) return { ok: false, text: "Ліцензія не дійсна: термін дії вийшов" };
+    if (today < from) return { ok: false, text: "Ліцензія ще не почала діяти" };
+    return { ok: true, text: "Ліцензія дійсна", daysLeft: to - today };
+  }
+
+  let shownDay = null;
+
   function checkLicense() {
+    shownDay = null;
     const type = typeSelect.value;
     const query = nickInput.value.trim().toLowerCase();
 
@@ -717,18 +760,22 @@ function highlightText(text, query) {
       return;
     }
 
-    const found = licensesData.find(lic =>
+    const matches = licensesData.filter(lic =>
       lic.type === type &&
       (lic.nick.toLowerCase() === query ||
         String(lic.number) === query ||
         (lic.mafiaName && lic.mafiaName.toLowerCase() === query))
     );
 
+    const found = matches.find(lic => licenseState(lic).ok) || matches[matches.length - 1];
+
     if (found) {
       const row = (label, value) => `<div class="license-result-row"><span>${label}</span><span>${esc(value)}</span></div>`;
       const term = (found.validFrom && found.validTo) ? row("Термін дії", `${found.validFrom} — ${found.validTo}`) : "";
       let rows;
-      let status = "Ліцензія дійсна";
+      const state = licenseState(found);
+      let status = state.text;
+      shownDay = kyivToday();
 
       if (found.type === "npu") {
         status = "Звання підтверджено";
@@ -739,9 +786,14 @@ function highlightText(text, query) {
         rows = row("Нік гравця", found.nick) + row("Тип ліцензії", licenseTypeNames[found.type] || found.type) + term + row("Номер ліцензії", found.number);
       }
 
+      if (state.daysLeft !== undefined) {
+        rows += row("Залишилось днів", state.daysLeft === 0 ? "останній день" : state.daysLeft);
+      }
+      const bad = state.ok ? "" : " invalid";
+
       result.innerHTML = `
-        <div class="license-result-card">
-          <span class="license-result-status">${status}</span>
+        <div class="license-result-card${bad}">
+          <span class="license-result-status${bad}">${status}</span>
           ${rows}
         </div>
       `;
@@ -760,6 +812,11 @@ function highlightText(text, query) {
   nickInput.addEventListener("keydown", (e) => {
     if (e.key === "Enter") checkLicense();
   });
+
+
+  setInterval(() => {
+    if (shownDay !== null && shownDay !== kyivToday()) checkLicense();
+  }, 30000);
 
   checkDuplicates();
 })();
@@ -981,7 +1038,6 @@ observer.observe(el);
 });
 })();
 
-// --- Розділ Території ---
 function renderTerritories(filterText = '') {
     const container = document.getElementById('territories-list');
     if (!container || typeof territoriesData === 'undefined') return;
@@ -1002,10 +1058,9 @@ function renderTerritories(filterText = '') {
         const card = document.createElement('div');
         card.className = 'territory-card';
 
-        // Перевірка статусу (чи вільна територія)
         const isFree = item.status === 'Вільна' || item.status === 'Свободна';
 
-        // Кнопка оренди для вільних територій
+        
         const rentButtonHtml = isFree
             ? `<a href="https://t.me/UH_Territory_bot" target="_blank" class="rent-btn">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">

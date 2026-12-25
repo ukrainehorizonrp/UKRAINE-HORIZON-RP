@@ -9,7 +9,7 @@ const territoriesData = [
     },
     {
         title: "Територія біля третього кілця",
-        image: "https://i.postimg.cc/8k76Wt4k/image-(6).webp",
+        image: "https://i.postimg.cc/zGM9ZDVT/image-(7).webp",
         owner: "Належить фракції Прокуратура",
         startDate: "21.12.2026",
         endDate: "Назавжди",

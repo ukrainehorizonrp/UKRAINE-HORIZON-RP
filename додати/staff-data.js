@@ -76,6 +76,12 @@ const staffData = {
         telegram: "https://t.me/Doggy_Arrrr ",
         avatar: "https://i.postimg.cc/nLFR26S0/image-(5).webp"
       }, 
+      {
+        name: "Суддя",
+        nick: "Yffgjjifh",
+        telegram: "https://t.me/Yarik4h",
+        avatar: "https://i.postimg.cc/4N20V4bf/image-(8).webp"
+      }, 
         
     ]
 

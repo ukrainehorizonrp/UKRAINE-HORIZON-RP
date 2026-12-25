@@ -107,7 +107,7 @@ const licensesData = [
       validTo: "21.03.2027"
      },
      {
-      number: "39845",
+      number: "09845",
       type: "weapon",
       nick: "YTNEON_2",
       validFrom: "21.12.2026",
@@ -120,19 +120,26 @@ const licensesData = [
       validFrom: "22.12.2026",
       validTo: "22.01.2027"
      },
-   {
+     {
       number: "37282",
       type: "weapon",
       nick: "matviy_sannytskyy",
       validFrom: "22.12.2026",
       validTo: "22.01.2027"
      },
-   {
+     {
       number: "08484",
       type: "weapon",
       nick: "Borus_fed",
       validFrom: "22.12.2026",
       validTo: "22.01.2027"
+     },
+     {
+      number: "09645",
+      type: "weapon",
+      nick: "Zoomsos123",
+      validFrom: "25.12.2026",
+      validTo: "25.03.2027"
      },
 
   // ==================== ЛІЦЕНЗІЇ АДВОКАТА ====================
@@ -244,20 +251,9 @@ const licensesData = [
       number: "24440",
       type: "mafia",
       mafiaName: "CNx",
-      nick: "Yffgjjifh",
-     },
-     {
-      number: "23333",
-      type: "mafia",
-      mafiaName: "GMP",
       nick: "SIGMA2019827",
      },
-     {
-      number: "20222",
-      type: "mafia",
-      mafiaName: "ТЦК",
-      nick: "Dddrrrtttyykjhj",
-     },
+
 
 
 ];
