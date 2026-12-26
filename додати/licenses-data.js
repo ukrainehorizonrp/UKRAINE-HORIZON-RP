@@ -106,13 +106,7 @@ const licensesData = [
       validFrom: "21.12.2026",
       validTo: "21.03.2027"
      },
-     {
-      number: "09845",
-      type: "weapon",
-      nick: "YTNEON_2",
-      validFrom: "21.12.2026",
-      validTo: "21.03.2027"
-     },
+  
      {
       number: "74366",
       type: "weapon",
